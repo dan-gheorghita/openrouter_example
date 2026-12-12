@@ -1,0 +1,3 @@
+# openrouter_example.py
+
+This Python script connects to the OpenRouter API to generate a chat completion using the free NVIDIA Nemotron 3.5 Lightning model. It first locates and loads an API key from a `.env` file positioned two directory levels above the script, then confirms the key is present. Using that key, it sends a simple user message (`"Say hello."`) to the specified model with streaming disabled, and prints the model's textual response to the console.
